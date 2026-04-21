@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Accidente - EHS Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">
+                        <i class="fas fa-user-safety"></i>
+                        <span th:text="${accidente.id != null} ? 'Editar Accidente' : 'Registrar Nuevo Accidente'"></span>
+                    </h4>
+                </div>
+                <div class="card-body">
+                    <form th:action="@{/accidentes/guardar}" th:object="${accidente}" method="post">
+
+                        <input type="hidden" th:field="*{id}" />
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Nombre del Empleado</label>
+                                <input type="text" th:field="*{nombreEmpleado}" class="form-control" required placeholder="Nombre completo">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Número de Empleado</label>
+                                <input type="text" th:field="*{numeroEmpleado}" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Fecha y Hora</label>
+                                <input type="datetime-local" th:field="*{fechaHoraAccidente}" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Lugar del Accidente</label>
+                                <input type="text" th:field="*{lugarAccidente}" class="form-control" required placeholder="Ej. Almacén, Planta 2">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Tipo de Lesión</label>
+                            <select th:field="*{tipoLesion}" class="form-select" required>
+                                <option value="">Seleccione una opción...</option>
+                                <option value="Contusión">Contusión</option>
+                                <option value="Corte/Laceración">Corte/Laceración</option>
+                                <option value="Quemadura">Quemadura</option>
+                                <option value="Fractura">Fractura</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Descripción del Accidente</label>
+                            <textarea th:field="*{descripcionAccidente}" class="form-control" rows="3" placeholder="Detalle cómo ocurrió el evento..."></textarea>
+                        </div>
+
+                        <div class="d-flex justify-content-end gap-2">
+                            <a th:href="@{/accidentes}" class="btn btn-secondary">Cancelar</a>
+                            <button type="submit" class="btn btn-success">
+                                <i class="fas fa-save"></i> Guardar Registro
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

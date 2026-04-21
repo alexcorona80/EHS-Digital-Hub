@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Certificado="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" CondicionesDePago="30 DIAS DE CREDITO" Exportacion="01" Fecha="2026-01-12T16:08:30" Folio="56505" FormaPago="99" LugarExpedicion="03840" MetodoPago="PPD" Moneda="MXN" NoCertificado="00001000000512279306" Sello="G4ANJg5VFUwG+AoW8PIMxsptVS7hflRgzFNk+dMkxdU8OJmXZ22go89H1GW0EAXQgB0sZp01u31u+VLadbAjq+v7LQBqv0q9cJQQF8WwZx0v0l+pgn9VNXYBAwAmoe1dV1OjcDZcNoZgSD9RzF+6wGaM4zYbEQOGa5XR2d7VRHlitwoRQkMn/bDehw3rTE1I6fDNQJpuGG3grb6Yvq0KjDAe0wFFaxv9JyFFk11wzmy+jaHnWdl5N8k0K8LXseIUUNfTIYzvP78AhEw8U3sLHzDcw+9Tcyugzr5RX+Xq1vKfAq/6dj7HMv4j92KAmuGUr2r9f/eOD86ZFs3pEMW8PA==" Serie="AGDL" SubTotal="2736.00" TipoDeComprobante="I" Total="3173.76" Version="4.0" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd">
+<cfdi:Emisor Nombre="MANEJO INTEGRAL DE RESIDUOS" RegimenFiscal="601" Rfc="MIR980115RE7"/>
+<cfdi:Receptor DomicilioFiscalReceptor="45019" Nombre="SOLUCIONES EN EMPAQUE Y LOGISTICA" RegimenFiscalReceptor="601" Rfc="SEL010228AU6" UsoCFDI="G03"/>
+<cfdi:Conceptos>
+<cfdi:Concepto Cantidad="1" ClaveProdServ="76121900" ClaveUnidad="E48" Descripcion="SERVICIO DE RECOLECCION" Importe="1200.00" ObjetoImp="02" Unidad="SERVICIO" ValorUnitario="1200.00">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="1200.00" Importe="192.00" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto Cantidad="1280" ClaveProdServ="11141606" ClaveUnidad="E48" Descripcion="MADERA" Importe="1536.00" ObjetoImp="02" Unidad="SERVICIO" ValorUnitario="1.20">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="1536.00" Importe="245.76" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+</cfdi:Conceptos>
+<cfdi:Impuestos TotalImpuestosTrasladados="437.76">
+<cfdi:Traslados>
+<cfdi:Traslado Base="2736.00" Importe="437.76" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+<cfdi:Complemento>
+<tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" FechaTimbrado="2026-01-12T16:09:36" NoCertificadoSAT="00001000000708518608" RfcProvCertif="IAD121214B34" SelloCFD="G4ANJg5VFUwG+AoW8PIMxsptVS7hflRgzFNk+dMkxdU8OJmXZ22go89H1GW0EAXQgB0sZp01u31u+VLadbAjq+v7LQBqv0q9cJQQF8WwZx0v0l+pgn9VNXYBAwAmoe1dV1OjcDZcNoZgSD9RzF+6wGaM4zYbEQOGa5XR2d7VRHlitwoRQkMn/bDehw3rTE1I6fDNQJpuGG3grb6Yvq0KjDAe0wFFaxv9JyFFk11wzmy+jaHnWdl5N8k0K8LXseIUUNfTIYzvP78AhEw8U3sLHzDcw+9Tcyugzr5RX+Xq1vKfAq/6dj7HMv4j92KAmuGUr2r9f/eOD86ZFs3pEMW8PA==" SelloSAT="CaUdAQIkr1VG5oiAmvV1bkbx9xk1UL0M9GG9OYxPVxvdWOCrbBHsIpgBhilLurhUDpwcPQsoRQ2H/fxRoz8ulYQWCdUqatq/Mooxip6SJoK3tOda9JGGKw6i7AkcIuqePTnpYbMdhJI8agxlB3H1EAQnrXms4w0s0ZTgt8EBi+IeASa7cTUNxj6XZkE82tyH/2GBMsGQOuLUJVOWN7JgN9uYMupl0FTcoS6I8xdrOchnu98njxYWIyP8l885FRNPeLKyt94T5BpTWS5MmF9pJD32kg2iXF175Eis35NjuVFjoJhwp4HP1J+1FVksVZH2sQncCxxVcltOp0RRdLL4WA==" UUID="470E5A9C-C379-4076-8658-3836688C5477" Version="1.1" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd"/>
+</cfdi:Complemento>
+<cfdi:Addenda>
+<requestForPayment contentVersion="1.3.1" documentStatus="ORIGINAL" documentStructureVersion="AMC7.1" type="SimpleInvoiceType">
+<requestForPaymentIdentification>
+<entityType>INVOICE</entityType>
+<uniqueCreatorIdentification>AGDL56505</uniqueCreatorIdentification>
+</requestForPaymentIdentification>
+<specialInstruction code="AAB">
+<text>30 DIAS DE CREDITO</text>
+</specialInstruction>
+<specialInstruction code="ZZZ">
+<text> TRES MIL CIENTO SETENTA Y TRES PESOS 76/100 M.N.</text>
+</specialInstruction>
+<orderIdentification>
+<referenceIdentification type="ON">ND</referenceIdentification>
+</orderIdentification>
+<AdditionalInformation>
+<referenceIdentification type="LEY01">MANIFIESTOS: TACTICA 0301/2025,</referenceIdentification>
+<referenceIdentification type="ATZ">0</referenceIdentification>
+</AdditionalInformation>
+<buyer>
+<gln>0000000000000</gln>
+</buyer>
+<seller>
+<gln>0000000000000</gln>
+<alternatePartyIdentification type="SELLER_ASSIGNED_IDENTIFIER_FOR_A_PARTY">ND</alternatePartyIdentification>
+</seller>
+<currency currencyISOCode="MXN">
+<currencyFunction>BILLING_CURRENCY</currencyFunction>
+<rateOfChange>1</rateOfChange>
+</currency>
+<lineItem number="1" type="SimpleInvoiceLineItemType">
+<tradeItemDescriptionInformation language="ES">
+<longText>SERVICIO DE RECOLECCION </longText>
+</tradeItemDescriptionInformation>
+<invoicedQuantity unitOfMeasure="SERVICIO">1</invoicedQuantity>
+<grossPrice>
+<Amount>0.00</Amount>
+</grossPrice>
+<netPrice>
+<Amount>0.00</Amount>
+</netPrice>
+<totalLineAmount>
+<grossAmount>
+<Amount>1200.00</Amount>
+</grossAmount>
+<netAmount>
+<Amount>1392.00</Amount>
+</netAmount>
+</totalLineAmount>
+</lineItem>
+<lineItem number="2" type="SimpleInvoiceLineItemType">
+<tradeItemDescriptionInformation language="ES">
+<longText>MADERA</longText>
+</tradeItemDescriptionInformation>
+<invoicedQuantity unitOfMeasure="SERVICIO">1280</invoicedQuantity>
+<grossPrice>
+<Amount>0.00</Amount>
+</grossPrice>
+<netPrice>
+<Amount>0.00</Amount>
+</netPrice>
+<totalLineAmount>
+<grossAmount>
+<Amount>1536.00</Amount>
+</grossAmount>
+<netAmount>
+<Amount>1781.76</Amount>
+</netAmount>
+</totalLineAmount>
+</lineItem>
+<tax type="VAT">
+<taxPercentage>0.16</taxPercentage>
+<taxAmount>437.76</taxAmount>
+<taxCategory>TRANSFERIDO</taxCategory>
+</tax>
+<payableAmount>
+<Amount>3173.76</Amount>
+</payableAmount>
+</requestForPayment>
+</cfdi:Addenda>
+</cfdi:Comprobante>

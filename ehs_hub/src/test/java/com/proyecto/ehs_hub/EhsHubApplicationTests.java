@@ -1,0 +1,13 @@
+package com.proyecto.ehs_hub;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class EhsHubApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
